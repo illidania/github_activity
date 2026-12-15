@@ -1,0 +1,393 @@
+[
+  {
+    "id": "29527975691",
+    "type": "PushEvent",
+    "actor": {
+      "id": 193164903,
+      "login": "illidania",
+      "display_login": "illidania",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/illidania",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193164903?"
+    },
+    "repo": {
+      "id": 1485214900,
+      "name": "illidania/nixos_conf",
+      "url": "https://api.github.com/repos/illidania/nixos_conf"
+    },
+    "payload": {
+      "repository_id": 1485214900,
+      "push_id": 53606033884,
+      "ref": "refs/heads/master",
+      "head": "b010406e8a286425a30addd1643e187dc188454d",
+      "before": "9b850d1017f2b602a75ee9ef654c52ea529a95a9"
+    },
+    "public": true,
+    "created_at": "2026-12-07T21:04:27Z"
+  },
+  {
+    "id": "22581650748",
+    "type": "PublicEvent",
+    "actor": {
+      "id": 193164903,
+      "login": "illidania",
+      "display_login": "illidania",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/illidania",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193164903?"
+    },
+    "repo": {
+      "id": 1485214900,
+      "name": "illidania/nixos_conf",
+      "url": "https://api.github.com/repos/illidania/nixos_conf"
+    },
+    "payload": {},
+    "public": true,
+    "created_at": "2026-12-05T23:38:37Z"
+  },
+  {
+    "id": "22159268187",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 193164903,
+      "login": "illidania",
+      "display_login": "illidania",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/illidania",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193164903?"
+    },
+    "repo": {
+      "id": 1422597771,
+      "name": "amosblomqvist/learnharness",
+      "url": "https://api.github.com/repos/amosblomqvist/learnharness"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-03T16:51:45Z"
+  },
+  {
+    "id": "28400476617",
+    "type": "PushEvent",
+    "actor": {
+      "id": 193164903,
+      "login": "illidania",
+      "display_login": "illidania",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/illidania",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193164903?"
+    },
+    "repo": {
+      "id": 1147768568,
+      "name": "illidania/illidania",
+      "url": "https://api.github.com/repos/illidania/illidania"
+    },
+    "payload": {
+      "repository_id": 1147768568,
+      "push_id": 51853823699,
+      "ref": "refs/heads/main",
+      "head": "04a5b7661627b2003f189483038cc4dc189ef754",
+      "before": "602227ff3e5ca01b35fc19bda8a23d9ca7ca12f2"
+    },
+    "public": true,
+    "created_at": "2026-11-25T17:08:41Z"
+  },
+  {
+    "id": "28400079934",
+    "type": "PushEvent",
+    "actor": {
+      "id": 193164903,
+      "login": "illidania",
+      "display_login": "illidania",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/illidania",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193164903?"
+    },
+    "repo": {
+      "id": 1147768568,
+      "name": "illidania/illidania",
+      "url": "https://api.github.com/repos/illidania/illidania"
+    },
+    "payload": {
+      "repository_id": 1147768568,
+      "push_id": 51853880980,
+      "ref": "refs/heads/main",
+      "head": "a0be41df6ab2e3d23e107c3af2f0e37de8beccdf",
+      "before": "04a5b7661627b2003f189483038cc4dc189ef754"
+    },
+    "public": true,
+    "created_at": "2026-11-25T17:09:09Z"
+  },
+  {
+    "id": "28174282839",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 193164903,
+      "login": "illidania",
+      "display_login": "illidania",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/illidania",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193164903?"
+    },
+    "repo": {
+      "id": 1469944837,
+      "name": "illidania/danil-malkov-card",
+      "url": "https://api.github.com/repos/illidania/danil-malkov-card"
+    },
+    "payload": {
+      "ref": "main",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/main",
+      "master_branch": "main",
+      "description": "Цифровая визитка: GraphQL backend на NestJS, Prisma, PostgreSQL и Docker",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-11-24T09:42:12Z"
+  },
+  {
+    "id": "28129079580",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 193164903,
+      "login": "illidania",
+      "display_login": "illidania",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/illidania",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193164903?"
+    },
+    "repo": {
+      "id": 1469399330,
+      "name": "illidania/hh-applicant-tool",
+      "url": "https://api.github.com/repos/illidania/hh-applicant-tool"
+    },
+    "payload": {
+      "ref": "fix-apply-null-experience",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/fix-apply-null-experience",
+      "master_branch": "main",
+      "description": "Скрипт/утилита для автоматизация дейcтвий на HH.RU через AI таких как: отклик на подходящие вакансии, обновление всех резюме и др. ",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-11-23T22:55:51Z"
+  },
+  {
+    "id": "21067553158",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 193164903,
+      "login": "illidania",
+      "display_login": "illidania",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/illidania",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193164903?"
+    },
+    "repo": {
+      "id": 610119456,
+      "name": "s3rgeym/hh-applicant-tool",
+      "url": "https://api.github.com/repos/s3rgeym/hh-applicant-tool"
+    },
+    "payload": {
+      "action": "merged",
+      "number": 102,
+      "pull_request": {
+        "url": "https://api.github.com/repos/s3rgeym/hh-applicant-tool/pulls/102",
+        "id": 5462670098,
+        "number": 102,
+        "head": {
+          "ref": "fix-apply-null-experience",
+          "sha": "e20b9cb6d9cfbdb55c55f9e1ecd8edbf6b0e8f12",
+          "repo": {
+            "id": 1469399330,
+            "url": "https://api.github.com/repos/illidania/hh-applicant-tool",
+            "name": "hh-applicant-tool"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "01fc9211770a1d4df95c0f554d8dedd3128250e7",
+          "repo": {
+            "id": 610119456,
+            "url": "https://api.github.com/repos/s3rgeym/hh-applicant-tool",
+            "name": "hh-applicant-tool"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-11-23T22:57:45Z"
+  },
+  {
+    "id": "21067403345",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 193164903,
+      "login": "illidania",
+      "display_login": "illidania",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/illidania",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193164903?"
+    },
+    "repo": {
+      "id": 610119456,
+      "name": "s3rgeym/hh-applicant-tool",
+      "url": "https://api.github.com/repos/s3rgeym/hh-applicant-tool"
+    },
+    "payload": {
+      "action": "opened",
+      "number": 102,
+      "pull_request": {
+        "url": "https://api.github.com/repos/s3rgeym/hh-applicant-tool/pulls/102",
+        "id": 5462670098,
+        "number": 102,
+        "head": {
+          "ref": "fix-apply-null-experience",
+          "sha": "e20b9cb6d9cfbdb55c55f9e1ecd8edbf6b0e8f12",
+          "repo": {
+            "id": 1469399330,
+            "url": "https://api.github.com/repos/illidania/hh-applicant-tool",
+            "name": "hh-applicant-tool"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "01fc9211770a1d4df95c0f554d8dedd3128250e7",
+          "repo": {
+            "id": 610119456,
+            "url": "https://api.github.com/repos/s3rgeym/hh-applicant-tool",
+            "name": "hh-applicant-tool"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-11-23T22:56:00Z"
+  },
+  {
+    "id": "21067380934",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 193164903,
+      "login": "illidania",
+      "display_login": "illidania",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/illidania",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193164903?"
+    },
+    "repo": {
+      "id": 610119456,
+      "name": "s3rgeym/hh-applicant-tool",
+      "url": "https://api.github.com/repos/s3rgeym/hh-applicant-tool"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1469399330,
+        "node_id": "R_kgDOV5VBIg",
+        "name": "hh-applicant-tool",
+        "full_name": "illidania/hh-applicant-tool",
+        "private": false,
+        "owner": {
+          "login": "illidania",
+          "id": 193164903,
+          "node_id": "U_kgDOC4N2Zw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/193164903?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/illidania",
+          "html_url": "https://github.com/illidania",
+          "followers_url": "https://api.github.com/users/illidania/followers",
+          "following_url": "https://api.github.com/users/illidania/following{/other_user}",
+          "gists_url": "https://api.github.com/users/illidania/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/illidania/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/illidania/subscriptions",
+          "organizations_url": "https://api.github.com/users/illidania/orgs",
+          "repos_url": "https://api.github.com/users/illidania/repos",
+          "events_url": "https://api.github.com/users/illidania/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/illidania/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/illidania/hh-applicant-tool",
+        "description": "Скрипт/утилита для автоматизация дейcтвий на HH.RU через AI таких как: отклик на подходящие вакансии, обновление всех резюме и др. ",
+        "fork": true,
+        "url": "https://api.github.com/repos/illidania/hh-applicant-tool",
+        "forks_url": "https://api.github.com/repos/illidania/hh-applicant-tool/forks",
+        "keys_url": "https://api.github.com/repos/illidania/hh-applicant-tool/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/illidania/hh-applicant-tool/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/illidania/hh-applicant-tool/teams",
+        "hooks_url": "https://api.github.com/repos/illidania/hh-applicant-tool/hooks",
+        "issue_events_url": "https://api.github.com/repos/illidania/hh-applicant-tool/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/illidania/hh-applicant-tool/events",
+        "assignees_url": "https://api.github.com/repos/illidania/hh-applicant-tool/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/illidania/hh-applicant-tool/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/illidania/hh-applicant-tool/tags",
+        "blobs_url": "https://api.github.com/repos/illidania/hh-applicant-tool/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/illidania/hh-applicant-tool/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/illidania/hh-applicant-tool/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/illidania/hh-applicant-tool/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/illidania/hh-applicant-tool/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/illidania/hh-applicant-tool/languages",
+        "stargazers_url": "https://api.github.com/repos/illidania/hh-applicant-tool/stargazers",
+        "contributors_url": "https://api.github.com/repos/illidania/hh-applicant-tool/contributors",
+        "subscribers_url": "https://api.github.com/repos/illidania/hh-applicant-tool/subscribers",
+        "subscription_url": "https://api.github.com/repos/illidania/hh-applicant-tool/subscription",
+        "commits_url": "https://api.github.com/repos/illidania/hh-applicant-tool/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/illidania/hh-applicant-tool/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/illidania/hh-applicant-tool/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/illidania/hh-applicant-tool/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/illidania/hh-applicant-tool/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/illidania/hh-applicant-tool/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/illidania/hh-applicant-tool/merges",
+        "archive_url": "https://api.github.com/repos/illidania/hh-applicant-tool/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/illidania/hh-applicant-tool/downloads",
+        "issues_url": "https://api.github.com/repos/illidania/hh-applicant-tool/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/illidania/hh-applicant-tool/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/illidania/hh-applicant-tool/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/illidania/hh-applicant-tool/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/illidania/hh-applicant-tool/labels{/name}",
+        "releases_url": "https://api.github.com/repos/illidania/hh-applicant-tool/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/illidania/hh-applicant-tool/deployments",
+        "created_at": "2026-11-23T22:55:42Z",
+        "updated_at": "2026-11-23T22:55:42Z",
+        "pushed_at": "2026-11-23T22:55:50Z",
+        "git_url": "git://github.com/illidania/hh-applicant-tool.git",
+        "ssh_url": "git@github.com:illidania/hh-applicant-tool.git",
+        "clone_url": "https://github.com/illidania/hh-applicant-tool.git",
+        "svn_url": "https://github.com/illidania/hh-applicant-tool",
+        "homepage": "",
+        "size": 2562,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-11-23T22:55:42Z"
+  }
+]
